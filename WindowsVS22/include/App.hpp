@@ -30,6 +30,9 @@
 #include "Renderer.hpp"
 #include "Mutex.hpp"
 
+// ###############
+// ## IMPORTANT ##
+// ###############
 // COMMENT OUT IF LOADING AND SAVING COUSES PROBLEMS
 #define LOAD_AND_SAVE 1
 
